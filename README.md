@@ -19,6 +19,6 @@ We build [PiriPiri AI](https://piripiriai.com/) for interview practice and meeti
 
 ![A fictional practice interview about improving dashboard performance](https://github.com/user-attachments/assets/b365c247-9b74-45f0-8862-e4ee7e855d33)
 
-[Watch the demo](https://downloads.piripiriai.com/reel/interview-480.mp4) · [Product and feedback](https://github.com/piripiriai/piripiri-ai) · [Download](https://piripiriai.com/download) · [Setup and troubleshooting](https://github.com/piripiriai/piripiri-docs) · [CV checker](https://piripiriai.com/cv-checker) · [Question library](https://piripiriai.com/interview-questions)
+[Watch the demo](https://downloads.piripiriai.com/reel/interview-480.mp4) · [Product and feedback](https://github.com/piripiriai/piripiri-ai) · [Download](https://piripiriai.com/download) · [Homebrew for Apple Silicon](https://github.com/piripiriai/homebrew-tap#install) · [Setup and troubleshooting](https://github.com/piripiriai/piripiri-docs) · [CV checker](https://piripiriai.com/cv-checker) · [Question library](https://piripiriai.com/interview-questions)
 
 For product questions, reach us at **hi@piripiriai.com**. Please keep private documents, recordings and account details out of public issues.
