@@ -2,6 +2,8 @@
 
 We build [PiriPiri AI](https://piripiriai.com/) for interview practice and meeting notes. We also publish free exercises you can use with a partner, a timer and a sheet of paper.
 
+[Resource library](https://piripiriai.github.io/) · [Wiki](https://github.com/piripiriai/piripiri-ai/wiki) · [Releases](https://github.com/piripiriai/piripiri-ai/releases)
+
 **Got 30 minutes?** Try the [mock interview kit](https://github.com/piripiriai/mock-interview-kit). Choose a role, answer a surprise follow-up and compare two attempts on the same scorecard.
 
 ## Prepare for your next interview
